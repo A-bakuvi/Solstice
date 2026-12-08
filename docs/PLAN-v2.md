@@ -96,7 +96,6 @@ Also done: Freighter connect with Testnet check, Horizon `getBalance` and `hasTr
 | **Fri Nov 13, 8:30 AM** | **Deadline: upload one-page solution overview** | Likely the basis of the Top 16 cut |
 | Fri Nov 13 to Sun Nov 15 | Test on other laptops and a phone. Backup video. Two full rehearsals with judge questions |  |
 | Mon Nov 16 | Project showcase, 4-7 PM, in person. Top 16 teams | Run demo-reset an hour before |
-| Tue Nov 17 | Finalist pitch prep, 11 AM-1 PM (Top 8 only). Fixes from showcase feedback only | Tuesday night is the real deck deadline |
 | **Wed Nov 18, 10 AM** | **Deadline: upload final slide deck** | Seven hours before finals |
 | Wed Nov 18 | Finals and awards, 5-7:30 PM, in person | Run demo-reset an hour before |
 
