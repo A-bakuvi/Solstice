@@ -5,7 +5,6 @@ Showcase, finals, and track details below were compiled from the organizer’s N
 ## Pitch and demo requirements
 
 - **Showcase, Top 16.** Bring a trifold display and select one teammate to give a three-minute verbal pitch at the booth. Slides are optional. The presentation “is required to include a one-minute demo video that demonstrates the functioning prototype.” The organizers specify that “Slide-only videos do not meet this requirement.”
-- **Finals, Top 8.** One teammate gives “A three minute verbal presentation accompanied by a Powerpoint slideshow” including the one-minute functioning-prototype video. Three minutes of judge Q&A follow. Use the organizer’s [PowerPoint template][template] and submit in “ppt format and NO animations or transitions please and NO adjustments after submission.”
 - **Devpost for both rounds.** Submit a publicly accessible demo video link, a public GitHub repo with complete source and a README with setup and run instructions, and a functional Stellar Testnet prototype with “the deployed contract ID(s) and/or a live application URL.” The live Devpost listing gives a cutoff of Nov 13 at 8:30 a.m. EST, the same as the one-page Showcase form. [Devpost][devpost]
 
 ## Deadlines and events
